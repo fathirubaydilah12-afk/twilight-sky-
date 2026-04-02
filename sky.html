@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calle Style</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+    body { background: #0f0f0f; color: white; }header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 50px; background: black; position: sticky; top: 0;
+}
+
+nav a { color: white; text-decoration: none; margin-left: 20px; font-size: 14px; }
+
+.hero {
+  height: 90vh; display: flex; justify-content: center; align-items: center;
+  background: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd53') center/cover;
+  text-align: center;
+}
+
+.hero h2 { font-size: 50px; background: rgba(0,0,0,0.5); padding: 20px; }
+
+.products {
+  padding: 50px; display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card { background: #1a1a1a; border-radius: 10px; overflow: hidden; transition: 0.3s; }
+.card:hover { transform: scale(1.05); }
+
+.card img { width: 100%; height: 300px; object-fit: cover; }
+
+.card-content { padding: 15px; }
+.card-content h3 { margin-bottom: 10px; }
+
+.btn {
+  display: inline-block; margin-top: 10px; padding: 10px 15px;
+  background: white; color: black; text-decoration: none; font-size: 14px;
+}
+
+/* Tombol WhatsApp Floating */
+.wa-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+
+footer { text-align: center; padding: 20px; background: black; margin-top: 50px; }
+
+  </style>
+</head>
+<body><header>
+  <h1>twilight sky</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Shop</a>
+    <a href="https://wa.me/6281234567890?text=Halo%20saya%20mau%20tanya%20tentang%20produk" target="_blank">Contact</a>
+  </nav>
+</header><section class="hero">
+  <h2>Streetwear for the Real Ones</h2>
+</section><section class="products" id="products">  <div class="card">
+    <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf">
+    <div class="card-content">
+      <h3>T-Shirt Black</h3>
+      <p>Rp 120.000</p>
+      <a href="https://wa.me/6281234567890?text=Halo%20saya%20mau%20order%20T-Shirt%20Black" class="btn" target="_blank">
+        Order Now
+      </a>
+    </div>
+  </div>  <div class="card">
+    <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+    <div class="card-content">
+      <h3>Hoodie Oversize</h3>
+      <p>Rp 250.000</p>
+      <a href="https://wa.me/6281234567890?text=Halo%20saya%20mau%20order%20Hoodie%20Oversize" class="btn" target="_blank">
+        Order Now
+      </a>
+    </div>
+  </div>  <div class="card">
+    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+    <div class="card-content">
+      <h3>Jacket Street</h3>
+      <p>Rp 350.000</p>
+      <a href="https://wa.me/6281234567890?text=Halo%20saya%20mau%20order%20Jacket%20Street" class="btn" target="_blank">
+        Order Now
+      </a>
+    </div>
+  </div></section><!-- Tombol WA Mengambang --><a href="https://wa.me/6283872629113text=Halo%20saya%20mau%20order" class="wa-float" target="_blank">
+  Chat WA
+</a><footer>
+  <p>© 2026 twilight sky Style. All Rights Reserved.</p>
+</footer></body>
+</html>
